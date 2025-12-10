@@ -1,0 +1,7 @@
+{
+  "name": "bytepeek-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
