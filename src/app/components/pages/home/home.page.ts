@@ -5,7 +5,7 @@ import { IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular/stan
 import { TitleComponent } from "../../atoms/title/title.component";
 
 @Component({
-  selector: 'app-home',
+  selector: 'bp-home',
   templateUrl: './home.page.html',
   styleUrls: ['./home.page.scss'],
   standalone: true,

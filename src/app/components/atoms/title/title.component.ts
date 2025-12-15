@@ -4,7 +4,7 @@ import { CommonModule } from '@angular/common';
 export type TitleSize = 'small' | 'medium' | 'large';
 
 @Component({
-  selector: 'app-title',
+  selector: 'bp-title',
   templateUrl: './title.component.html',
   styleUrls: ['./title.component.scss'],
   standalone: true,
