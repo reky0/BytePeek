@@ -1,0 +1,17 @@
+.title {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.2;
+
+  &--small {
+    font-size: 1.125rem; // 18px
+  }
+
+  &--medium {
+    font-size: 1.5rem; // 24px
+  }
+
+  &--large {
+    font-size: 2rem; // 32px
+  }
+}
