@@ -1,2 +1,196 @@
 // For information on how to create your own theme, please refer to:
 // https://ionicframework.com/docs/theming/
+
+// BytePeek Custom Theme - Charcoal, Teal, and White Palette
+// ============================================================
+
+:root {
+  // Primary color - Teal (main brand color)
+  --ion-color-primary: #17a2b8;
+  --ion-color-primary-rgb: 23, 162, 184;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #148fa3;
+  --ion-color-primary-tint: #2eb2c7;
+
+  // Secondary color - Charcoal (accent color)
+  --ion-color-secondary: #2c3e50;
+  --ion-color-secondary-rgb: 44, 62, 80;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #273647;
+  --ion-color-secondary-tint: #415d78;
+
+  // Tertiary color - Light Charcoal (additional accent)
+  --ion-color-tertiary: #3d5066;
+  --ion-color-tertiary-rgb: 61, 80, 102;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #36455a;
+  --ion-color-tertiary-tint: #505d79;
+
+  // Success color - Teal variant
+  --ion-color-success: #10b981;
+  --ion-color-success-rgb: 16, 185, 129;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #0e9e73;
+  --ion-color-success-tint: #28c98e;
+
+  // Warning color - Warm accent
+  --ion-color-warning: #f59e0b;
+  --ion-color-warning-rgb: 245, 158, 11;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #d9860a;
+  --ion-color-warning-tint: #f6a823;
+
+  // Danger color - Warm red
+  --ion-color-danger: #ef4444;
+  --ion-color-danger-rgb: 239, 68, 68;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #d63d3d;
+  --ion-color-danger-tint: #f15656;
+
+  // Light color - White
+  --ion-color-light: #f8f9fa;
+  --ion-color-light-rgb: 248, 249, 250;
+  --ion-color-light-contrast: #2c3e50;
+  --ion-color-light-contrast-rgb: 44, 62, 80;
+  --ion-color-light-shade: #dcdde0;
+  --ion-color-light-tint: #f9fafb;
+
+  // Medium color - Light gray
+  --ion-color-medium: #a0a0a0;
+  --ion-color-medium-rgb: 160, 160, 160;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #8d8d8d;
+  --ion-color-medium-tint: #aaaaaa;
+
+  // Dark color - Charcoal
+  --ion-color-dark: #1a252f;
+  --ion-color-dark-rgb: 26, 37, 47;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #171f29;
+  --ion-color-dark-tint: #313d4a;
+}
+
+/**
+ * iOS specific theme overrides (optional)
+ */
+.ios {
+  --ion-color-step-50: #f2f2f2;
+  --ion-color-step-100: #e6e6e6;
+  --ion-color-step-150: #d9d9d9;
+  --ion-color-step-200: #cccccc;
+  --ion-color-step-250: #bfbfbf;
+  --ion-color-step-300: #b3b3b3;
+  --ion-color-step-350: #a6a6a6;
+  --ion-color-step-400: #999999;
+  --ion-color-step-450: #8d8d8d;
+  --ion-color-step-500: #808080;
+  --ion-color-step-550: #737373;
+  --ion-color-step-600: #666666;
+  --ion-color-step-650: #595959;
+  --ion-color-step-700: #4d4d4d;
+  --ion-color-step-750: #404040;
+  --ion-color-step-800: #333333;
+  --ion-color-step-850: #262626;
+  --ion-color-step-900: #1a1a1a;
+  --ion-color-step-950: #0d0d0d;
+
+  --ion-toolbar-background: #f8f9fa;
+  --ion-toolbar-border-color: #d9d9d9;
+  --ion-toolbar-color: #2c3e50;
+  --ion-toolbar-text-color: #2c3e50;
+}
+
+/**
+ * Android specific theme overrides (optional)
+ */
+.md {
+  --ion-color-step-50: #f2f2f2;
+  --ion-color-step-100: #e6e6e6;
+  --ion-color-step-150: #d9d9d9;
+  --ion-color-step-200: #cccccc;
+  --ion-color-step-250: #bfbfbf;
+  --ion-color-step-300: #b3b3b3;
+  --ion-color-step-350: #a6a6a6;
+  --ion-color-step-400: #999999;
+  --ion-color-step-450: #8d8d8d;
+  --ion-color-step-500: #808080;
+  --ion-color-step-550: #737373;
+  --ion-color-step-600: #666666;
+  --ion-color-step-650: #595959;
+  --ion-color-step-700: #4d4d4d;
+  --ion-color-step-750: #404040;
+  --ion-color-step-800: #333333;
+  --ion-color-step-850: #262626;
+  --ion-color-step-900: #1a1a1a;
+  --ion-color-step-950: #0d0d0d;
+
+  --ion-card-background: #ffffff;
+  --ion-toolbar-background: #f8f9fa;
+  --ion-toolbar-border-color: #d9d9d9;
+}
+
+/**
+ * Dark Mode Theme
+ * For devices or browsers with dark mode enabled
+ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    // Step colors for dark mode
+    --ion-color-step-50: #1a1a1a;
+    --ion-color-step-100: #262626;
+    --ion-color-step-150: #333333;
+    --ion-color-step-200: #404040;
+    --ion-color-step-250: #4d4d4d;
+    --ion-color-step-300: #595959;
+    --ion-color-step-350: #666666;
+    --ion-color-step-400: #737373;
+    --ion-color-step-450: #808080;
+    --ion-color-step-500: #8d8d8d;
+    --ion-color-step-550: #999999;
+    --ion-color-step-600: #a6a6a6;
+    --ion-color-step-650: #b3b3b3;
+    --ion-color-step-700: #bfbfbf;
+    --ion-color-step-750: #cccccc;
+    --ion-color-step-800: #d9d9d9;
+    --ion-color-step-850: #e6e6e6;
+    --ion-color-step-900: #f2f2f2;
+    --ion-color-step-950: #ffffff;
+
+    // Dark mode backgrounds and text
+    --ion-background-color: #1a252f;
+    --ion-background-color-rgb: 26, 37, 47;
+    --ion-text-color: #f8f9fa;
+    --ion-text-color-rgb: 248, 249, 250;
+    
+    // Toolbar styling for dark mode
+    --ion-toolbar-background: #2c3e50;
+    --ion-toolbar-border-color: #1a252f;
+    --ion-toolbar-color: #f8f9fa;
+    --ion-toolbar-text-color: #f8f9fa;
+    
+    // Card styling for dark mode
+    --ion-card-background: #273647;
+  }
+  
+  .ios {
+    --ion-toolbar-background: #2c3e50;
+    --ion-toolbar-border-color: #1a252f;
+    --ion-toolbar-color: #f8f9fa;
+    --ion-toolbar-text-color: #f8f9fa;
+  }
+  
+  .md {
+    --ion-toolbar-background: #2c3e50;
+    --ion-toolbar-border-color: #1a252f;
+    --ion-toolbar-color: #f8f9fa;
+    --ion-toolbar-text-color: #f8f9fa;
+  }
+}
