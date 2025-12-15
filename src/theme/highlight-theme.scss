@@ -1,0 +1,88 @@
+/**
+ * BytePeek Custom Highlight.js Theme
+ * Uses the app's color palette: Teal, Charcoal, and White
+ */
+
+.hljs {
+  background-color: var(--ion-color-dark);
+  color: var(--ion-color-light);
+}
+
+.hljs-attr,
+.hljs-attribute {
+  color: var(--ion-color-primary); /* Teal - #17a2b8 */
+}
+
+.hljs-literal,
+.hljs-meta,
+.hljs-number,
+.hljs-params,
+.hljs-variable {
+  color: var(--ion-color-warning); /* Warm accent - #f59e0b */
+}
+
+.hljs-bullet,
+.hljs-string,
+.hljs-addition {
+  color: var(--ion-color-success); /* Teal variant - #10b981 */
+}
+
+.hljs-code {
+  color: var(--ion-color-primary-tint); /* Light Teal */
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--ion-color-medium); /* Light gray - #a0a0a0 */
+}
+
+.hljs-name,
+.hljs-selector-tag,
+.hljs-selector-class,
+.hljs-selector-id {
+  color: var(--ion-color-primary); /* Teal - #17a2b8 */
+}
+
+.hljs-attr-name {
+  color: var(--ion-color-primary); /* Teal */
+}
+
+.hljs-regexp,
+.hljs-relation {
+  color: var(--ion-color-warning); /* Warm accent */
+}
+
+.hljs-keyword {
+  color: var(--ion-color-primary-tint); /* Light Teal */
+}
+
+.hljs-symbol,
+.hljs-punctuation,
+.hljs-link {
+  color: var(--ion-color-light); /* White */
+}
+
+.hljs-title,
+.hljs-section {
+  color: var(--ion-color-primary); /* Teal */
+}
+
+.hljs-built_in {
+  color: var(--ion-color-primary-tint); /* Light Teal */
+}
+
+.hljs-deletion,
+.hljs-string-interpolation,
+.hljs-exception,
+.hljs-selector-pseudo {
+  color: var(--ion-color-danger); /* Danger red - #ef4444 */
+}
+
+.hljs-emphasis {
+  color: var(--ion-color-tertiary); /* Light Charcoal */
+}
+
+.hljs-strong {
+  font-weight: bold;
+  color: var(--ion-color-primary); /* Teal */
+}

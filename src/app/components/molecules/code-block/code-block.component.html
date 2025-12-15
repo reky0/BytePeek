@@ -1,0 +1,18 @@
+<div class="code-block">
+  <div class="code-block__header">
+    <span class="code-block__language">{{ language }}</span>
+    <ion-button
+      fill="clear"
+      size="small"
+      (click)="copyToClipboard()"
+      class="code-block__copy-btn"
+    >
+      <ion-icon
+        slot="start"
+        [icon]="isCopied() ? checkIcon : copyIcon"
+      ></ion-icon>
+      {{ isCopied() ? 'Copied!' : 'Copy' }}
+    </ion-button>
+  </div>
+  <pre class="code-block__code"><code [innerHTML]="highlightedCode()" class="hljs"></code></pre>
+</div>

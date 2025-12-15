@@ -1,0 +1,54 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Demo</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Demo</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <bp-title size="large">Welcome to Bytepeek!</bp-title>
+  <bp-title size="medium">Welcome to Bytepeek!</bp-title>
+  <bp-title size="small">Welcome to Bytepeek!</bp-title>
+
+  <br />
+
+  <bp-text type="short">SHORT TEXT => Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente, quisquam
+    soluta fugiat architecto reprehenderit commodi suscipit vitae quaerat odio veniam quos neque optio, et corporis
+    expedita animi. Sit, officiis dolores!</bp-text>
+  <bp-text type="long">LONG TEXT => Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores sunt tempore
+    quibusdam neque! Culpa, nesciunt! Ipsum sapiente vel labore ratione quasi ducimus pariatur repudiandae. Omnis est
+    nemo id dicta nisi?</bp-text>
+
+  <br />
+
+  <ion-grid>
+    <ion-row>
+      <ion-col size="6">
+        <bp-code-block [code]="pythonCode" language="python" />
+      </ion-col>
+
+      <ion-col size="6">
+        <bp-code-block [code]="javascriptCode" language="javascript" />
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <br />
+
+  <ion-grid>
+    <ion-row>
+      <ion-col size="6">
+        <bp-code-block [code]="cssCode" language="css" />
+      </ion-col>
+
+      <ion-col size="6">
+        <bp-code-block [code]="sqlCode" language="sql" />
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
