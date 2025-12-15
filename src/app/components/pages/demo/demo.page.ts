@@ -5,13 +5,14 @@ import { IonContent, IonHeader, IonTitle, IonToolbar, IonGrid, IonReorder, IonRo
 import { TitleComponent } from "../../atoms/title/title.component";
 import { TextComponent } from "../../atoms/text/text.component";
 import { CodeBlockComponent } from "../../molecules/code-block/code-block.component";
+import { CardComponent } from '../../atoms/card/card.component';
 
 @Component({
   selector: 'bp-demo',
   templateUrl: './demo.page.html',
   styleUrls: ['./demo.page.scss'],
   standalone: true,
-  imports: [IonRow, IonReorder, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule, TitleComponent, TextComponent, CodeBlockComponent, IonGrid, IonCol]
+  imports: [IonRow, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule, TitleComponent, TextComponent, CodeBlockComponent, IonGrid, IonCol, CardComponent]
 })
 export class DemoPage implements OnInit {
   pythonCode = `# BytePeek - Code Analysis Platform

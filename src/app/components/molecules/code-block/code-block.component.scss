@@ -1,31 +1,31 @@
 .code-block {
-  background-color: var(--ion-color-dark);
+  background-color: #f8f9fa;
   border-radius: 0.5rem;
   overflow: hidden;
-  border: 1px solid #333;
+  border: 1px solid #d9d9d9;
 
   &__header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0.75rem 1rem;
-    background-color: #2d2d2d;
-    border-bottom: 1px solid #333;
+    background-color: #e9ecef;
+    border-bottom: 1px solid #d9d9d9;
   }
 
   &__language {
     font-family: var(--font-ubuntu-mono);
     font-size: 0.75rem;
-    color: #888;
+    color: #6c757d;
     text-transform: uppercase;
     letter-spacing: 0.05em;
   }
 
   &__copy-btn {
-    --color: #888;
+    --color: #6c757d;
 
     &:hover {
-      --color: #bbb;
+      --color: #495057;
     }
 
     ion-icon {
@@ -41,8 +41,8 @@
     font-family: var(--font-ubuntu-mono);
     font-size: 0.875rem;
     line-height: 1.6;
-    color: #d4d4d4;
-    background-color: var(--ion-color-dark);
+    color: var(--ion-color-secondary);
+    background-color: #f8f9fa;
     overflow-x: auto;
 
     code {
@@ -50,6 +50,36 @@
       padding: 1rem 1rem 1rem 1rem;
       white-space: pre;
       word-break: break-word;
+    }
+  }
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .code-block {
+    background-color: var(--ion-color-dark);
+    border-color: #333;
+
+    &__header {
+      background-color: #2d2d2d;
+      border-bottom-color: #333;
+    }
+
+    &__language {
+      color: #888;
+    }
+
+    &__copy-btn {
+      --color: #888;
+
+      &:hover {
+        --color: #bbb;
+      }
+    }
+
+    &__code {
+      color: #d4d4d4;
+      background-color: var(--ion-color-dark);
     }
   }
 }

@@ -1,6 +1,7 @@
 .text {
   margin: 0;
   line-height: 1.5;
+  color: var(--ion-color-secondary);
 
   &--short {
     font-family: var(--font-nunito);
@@ -8,5 +9,12 @@
 
   &--long {
     font-family: var(--font-inter);
+  }
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .text {
+    color: var(--ion-color-light);
   }
 }

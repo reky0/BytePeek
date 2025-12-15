@@ -3,7 +3,8 @@ import { Routes } from '@angular/router';
 export const routes: Routes = [
   {
     path: 'home',
-    loadComponent: () => import('./components/pages/home/home.page').then( m => m.HomePage)
+    loadComponent: () => import('./components/pages/home/home.page').then( m => m.HomePage),
+    title: 'BytePeek | Home'
   },
   {
     path: '',
@@ -12,6 +13,7 @@ export const routes: Routes = [
   },
   {
     path: 'demo',
-    loadComponent: () => import('./components/pages/demo/demo.page').then( m => m.DemoPage)
+    loadComponent: () => import('./components/pages/demo/demo.page').then( m => m.DemoPage),
+    title: 'BytePeek | Demo'
   }
 ];

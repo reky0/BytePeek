@@ -76,6 +76,21 @@
   --ion-color-dark-contrast-rgb: 255, 255, 255;
   --ion-color-dark-shade: #171f29;
   --ion-color-dark-tint: #313d4a;
+
+  // Light mode backgrounds and text
+  --ion-background-color: #ffffff;
+  --ion-background-color-rgb: 255, 255, 255;
+  --ion-text-color: #2c3e50;
+  --ion-text-color-rgb: 44, 62, 80;
+
+  // Toolbar styling for light mode
+  --ion-toolbar-background: #f8f9fa;
+  --ion-toolbar-border-color: #d9d9d9;
+  --ion-toolbar-color: #2c3e50;
+  --ion-toolbar-text-color: #2c3e50;
+
+  // Card styling for light mode
+  --ion-card-background: #ffffff;
 }
 
 /**
@@ -169,24 +184,24 @@
     --ion-background-color-rgb: 26, 37, 47;
     --ion-text-color: #f8f9fa;
     --ion-text-color-rgb: 248, 249, 250;
-    
+
     // Toolbar styling for dark mode
     --ion-toolbar-background: #2c3e50;
     --ion-toolbar-border-color: #1a252f;
     --ion-toolbar-color: #f8f9fa;
     --ion-toolbar-text-color: #f8f9fa;
-    
+
     // Card styling for dark mode
     --ion-card-background: #273647;
   }
-  
+
   .ios {
     --ion-toolbar-background: #2c3e50;
     --ion-toolbar-border-color: #1a252f;
     --ion-toolbar-color: #f8f9fa;
     --ion-toolbar-text-color: #f8f9fa;
   }
-  
+
   .md {
     --ion-toolbar-background: #2c3e50;
     --ion-toolbar-border-color: #1a252f;

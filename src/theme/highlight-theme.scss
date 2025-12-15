@@ -3,9 +3,10 @@
  * Uses the app's color palette: Teal, Charcoal, and White
  */
 
+/* Light Mode (Default) */
 .hljs {
-  background-color: var(--ion-color-dark);
-  color: var(--ion-color-light);
+  background-color: #f8f9fa;
+  color: var(--ion-color-secondary);
 }
 
 .hljs-attr,
@@ -28,12 +29,12 @@
 }
 
 .hljs-code {
-  color: var(--ion-color-primary-tint); /* Light Teal */
+  color: var(--ion-color-primary-shade); /* Dark Teal */
 }
 
 .hljs-comment,
 .hljs-quote {
-  color: var(--ion-color-medium); /* Light gray - #a0a0a0 */
+  color: #6c757d; /* Medium gray */
 }
 
 .hljs-name,
@@ -53,13 +54,13 @@
 }
 
 .hljs-keyword {
-  color: var(--ion-color-primary-tint); /* Light Teal */
+  color: var(--ion-color-primary-shade); /* Dark Teal */
 }
 
 .hljs-symbol,
 .hljs-punctuation,
 .hljs-link {
-  color: var(--ion-color-light); /* White */
+  color: var(--ion-color-secondary); /* Charcoal */
 }
 
 .hljs-title,
@@ -68,7 +69,7 @@
 }
 
 .hljs-built_in {
-  color: var(--ion-color-primary-tint); /* Light Teal */
+  color: var(--ion-color-primary-shade); /* Dark Teal */
 }
 
 .hljs-deletion,
@@ -86,3 +87,35 @@
   font-weight: bold;
   color: var(--ion-color-primary); /* Teal */
 }
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .hljs {
+    background-color: var(--ion-color-dark);
+    color: var(--ion-color-light);
+  }
+
+  .hljs-code {
+    color: var(--ion-color-primary-tint); /* Light Teal */
+  }
+
+  .hljs-comment,
+  .hljs-quote {
+    color: var(--ion-color-medium); /* Light gray - #a0a0a0 */
+  }
+
+  .hljs-keyword {
+    color: var(--ion-color-primary-tint); /* Light Teal */
+  }
+
+  .hljs-symbol,
+  .hljs-punctuation,
+  .hljs-link {
+    color: var(--ion-color-light); /* White */
+  }
+
+  .hljs-built_in {
+    color: var(--ion-color-primary-tint); /* Light Teal */
+  }
+}
+
