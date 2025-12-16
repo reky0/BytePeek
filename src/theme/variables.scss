@@ -91,6 +91,33 @@
 
   // Card styling for light mode
   --ion-card-background: #ffffff;
+
+  // Spacing variables - Margin and Padding
+  // =======================================
+  // Extra Small
+  --spacing-xs: 4px;
+  --margin-xs: var(--spacing-xs);
+  --padding-xs: var(--spacing-xs);
+
+  // Small
+  --spacing-sm: 8px;
+  --margin-sm: var(--spacing-sm);
+  --padding-sm: var(--spacing-sm);
+
+  // Medium
+  --spacing-md: 16px;
+  --margin-md: var(--spacing-md);
+  --padding-md: var(--spacing-md);
+
+  // Large
+  --spacing-lg: 24px;
+  --margin-lg: var(--spacing-lg);
+  --padding-lg: var(--spacing-lg);
+
+  // Extra Large
+  --spacing-xl: 32px;
+  --margin-xl: var(--spacing-xl);
+  --padding-xl: var(--spacing-xl);
 }
 
 /**
