@@ -59,3 +59,27 @@
 body {
   font-family: var(--font-nunito);
 }
+
+/* Text Selection Styling - Light Mode */
+::selection {
+  background-color: rgba(23, 162, 184, 0.3); /* Teal with 30% opacity */
+  color: #2c3e50; /* Charcoal text */
+}
+
+::-moz-selection {
+  background-color: rgba(23, 162, 184, 0.3); /* Teal with 30% opacity */
+  color: #2c3e50; /* Charcoal text */
+}
+
+/* Text Selection Styling - Dark Mode */
+@media (prefers-color-scheme: dark) {
+  ::selection {
+    background-color: rgba(23, 162, 184, 0.4); /* Teal with 40% opacity for better visibility */
+    color: #f8f9fa; /* Light text */
+  }
+
+  ::-moz-selection {
+    background-color: rgba(23, 162, 184, 0.4); /* Teal with 40% opacity for better visibility */
+    color: #f8f9fa; /* Light text */
+  }
+}

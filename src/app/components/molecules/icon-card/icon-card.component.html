@@ -1,0 +1,18 @@
+<bp-card [clickable]="clickable">
+  <ion-grid class="icon-card-grid">
+    <ion-row class="ion-align-items-center">
+      <ion-col size="2" class="icon-card__icon-col">
+        @if (iconType === 'image') {
+          <img [src]="iconValue" [alt]="title" class="icon-card__image" [class]="'icon-card__image--' + titleSize" />
+        } @else if (iconType === 'ionic') {
+          <ion-icon [name]="iconValue" class="icon-card__ionic-icon" [class]="'icon-card__ionic-icon--' + titleSize"></ion-icon>
+        } @else if (iconType === 'text') {
+          <span class="icon-card__text" [class]="'icon-card__text--' + titleSize">{{ iconValue }}</span>
+        }
+      </ion-col>
+      <ion-col size="10" class="icon-card__title-col">
+        <bp-title [size]="titleSize">{{ title }}</bp-title>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</bp-card>

@@ -1,0 +1,78 @@
+.icon-card-grid {
+  padding: 0;
+  margin: 0;
+}
+
+.icon-card__icon-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.icon-card__title-col {
+  display: flex;
+  align-items: center;
+  padding-left: 1rem;
+}
+
+.icon-card__image {
+  width: auto;
+  border-radius: 0.5rem;
+  object-fit: cover;
+
+  &--small {
+    height: 30px; // Matches ionic/text small (1.875rem)
+    max-width: 32px;
+  }
+
+  &--medium {
+    height: 40px; // Matches ionic/text medium (2.5rem)
+    max-width: 48px;
+  }
+
+  &--large {
+    height: 52px; // Matches ionic/text large (3.25rem)
+    max-width: 64px;
+  }
+}
+
+.icon-card__ionic-icon {
+  color: var(--ion-color-primary);
+
+  &--small {
+    font-size: 1.875rem; // 30px - proportional to title small
+  }
+
+  &--medium {
+    font-size: 2.5rem; // 40px - proportional to title medium
+  }
+
+  &--large {
+    font-size: 3.25rem; // 52px - proportional to title large
+  }
+}
+
+.icon-card__text {
+  line-height: 1;
+  text-align: center;
+
+  &--small {
+    font-size: 1.875rem; // 30px - proportional to title small
+  }
+
+  &--medium {
+    font-size: 2.5rem; // 40px - proportional to title medium
+  }
+
+  &--large {
+    font-size: 3.25rem; // 52px - proportional to title large
+  }
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  .icon-card__ionic-icon {
+    color: var(--ion-color-primary-tint);
+  }
+}
