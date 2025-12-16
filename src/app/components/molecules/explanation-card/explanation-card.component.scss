@@ -1,0 +1,17 @@
+.explanation-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  &__title {
+    text-align: left;
+  }
+
+  &__text {
+    text-align: left;
+  }
+
+  &__code {
+    margin-top: 4px;
+  }
+}

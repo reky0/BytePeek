@@ -1,0 +1,11 @@
+<bp-card [clickable]="clickable">
+  <div class="explanation-card">
+    <bp-title [size]="'medium'" class="explanation-card__title">{{ title }}</bp-title>
+    <bp-text [type]="'long'" class="explanation-card__text">{{ text }}</bp-text>
+    @if (code) {
+      <div class="explanation-card__code">
+        <bp-code-block [code]="code" [language]="language"></bp-code-block>
+      </div>
+    }
+  </div>
+</bp-card>
