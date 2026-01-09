@@ -53,10 +53,17 @@
   --font-nunito: 'Nunito', sans-serif;
   --font-inter: 'Inter', sans-serif;
   --font-ubuntu-mono: 'Ubuntu Mono', monospace;
+
+  // Set Nunito as default font for all Ionic components
+  --ion-font-family: var(--font-nunito);
 }
 
 /* Default App Font */
 body {
+  font-family: var(--font-nunito);
+}
+
+* {
   font-family: var(--font-nunito);
 }
 
@@ -83,3 +90,89 @@ body {
     color: #f8f9fa; /* Light text */
   }
 }
+
+/**
+ * BytePeek Spacing Utility Classes
+ * ---------------------------------------------------
+ * Custom spacing utilities using bp- prefix
+ */
+
+// Margin utilities
+.bp-m-0 { margin: 0 !important; }
+.bp-m-xs { margin: var(--margin-xs) !important; }
+.bp-m-sm { margin: var(--margin-sm) !important; }
+.bp-m-md { margin: var(--margin-md) !important; }
+.bp-m-lg { margin: var(--margin-lg) !important; }
+.bp-m-xl { margin: var(--margin-xl) !important; }
+
+// Margin top utilities
+.bp-mt-0 { margin-top: 0 !important; }
+.bp-mt-xs { margin-top: var(--margin-xs) !important; }
+.bp-mt-sm { margin-top: var(--margin-sm) !important; }
+.bp-mt-md { margin-top: var(--margin-md) !important; }
+.bp-mt-lg { margin-top: var(--margin-lg) !important; }
+.bp-mt-xl { margin-top: var(--margin-xl) !important; }
+
+// Margin bottom utilities
+.bp-mb-0 { margin-bottom: 0 !important; }
+.bp-mb-xs { margin-bottom: var(--margin-xs) !important; }
+.bp-mb-sm { margin-bottom: var(--margin-sm) !important; }
+.bp-mb-md { margin-bottom: var(--margin-md) !important; }
+.bp-mb-lg { margin-bottom: var(--margin-lg) !important; }
+.bp-mb-xl { margin-bottom: var(--margin-xl) !important; }
+
+// Margin left utilities
+.bp-ml-0 { margin-left: 0 !important; }
+.bp-ml-xs { margin-left: var(--margin-xs) !important; }
+.bp-ml-sm { margin-left: var(--margin-sm) !important; }
+.bp-ml-md { margin-left: var(--margin-md) !important; }
+.bp-ml-lg { margin-left: var(--margin-lg) !important; }
+.bp-ml-xl { margin-left: var(--margin-xl) !important; }
+
+// Margin right utilities
+.bp-mr-0 { margin-right: 0 !important; }
+.bp-mr-xs { margin-right: var(--margin-xs) !important; }
+.bp-mr-sm { margin-right: var(--margin-sm) !important; }
+.bp-mr-md { margin-right: var(--margin-md) !important; }
+.bp-mr-lg { margin-right: var(--margin-lg) !important; }
+.bp-mr-xl { margin-right: var(--margin-xl) !important; }
+
+// Padding utilities
+.bp-p-0 { padding: 0 !important; }
+.bp-p-xs { padding: var(--padding-xs) !important; }
+.bp-p-sm { padding: var(--padding-sm) !important; }
+.bp-p-md { padding: var(--padding-md) !important; }
+.bp-p-lg { padding: var(--padding-lg) !important; }
+.bp-p-xl { padding: var(--padding-xl) !important; }
+
+// Padding top utilities
+.bp-pt-0 { padding-top: 0 !important; }
+.bp-pt-xs { padding-top: var(--padding-xs) !important; }
+.bp-pt-sm { padding-top: var(--padding-sm) !important; }
+.bp-pt-md { padding-top: var(--padding-md) !important; }
+.bp-pt-lg { padding-top: var(--padding-lg) !important; }
+.bp-pt-xl { padding-top: var(--padding-xl) !important; }
+
+// Padding bottom utilities
+.bp-pb-0 { padding-bottom: 0 !important; }
+.bp-pb-xs { padding-bottom: var(--padding-xs) !important; }
+.bp-pb-sm { padding-bottom: var(--padding-sm) !important; }
+.bp-pb-md { padding-bottom: var(--padding-md) !important; }
+.bp-pb-lg { padding-bottom: var(--padding-lg) !important; }
+.bp-pb-xl { padding-bottom: var(--padding-xl) !important; }
+
+// Padding left utilities
+.bp-pl-0 { padding-left: 0 !important; }
+.bp-pl-xs { padding-left: var(--padding-xs) !important; }
+.bp-pl-sm { padding-left: var(--padding-sm) !important; }
+.bp-pl-md { padding-left: var(--padding-md) !important; }
+.bp-pl-lg { padding-left: var(--padding-lg) !important; }
+.bp-pl-xl { padding-left: var(--padding-xl) !important; }
+
+// Padding right utilities
+.bp-pr-0 { padding-right: 0 !important; }
+.bp-pr-xs { padding-right: var(--padding-xs) !important; }
+.bp-pr-sm { padding-right: var(--padding-sm) !important; }
+.bp-pr-md { padding-right: var(--padding-md) !important; }
+.bp-pr-lg { padding-right: var(--padding-lg) !important; }
+.bp-pr-xl { padding-right: var(--padding-xl) !important; }
