@@ -22,14 +22,16 @@ ion-tabs {
 
     &[aria-selected="true"],
     &.tab-selected {
-      ion-icon, ion-label {
+      ion-icon,
+      ion-label {
         color: var(--ion-color-primary);
         font-weight: 600;
       }
     }
 
     &:not([disabled]):hover {
-      ion-icon, ion-label {
+      ion-icon,
+      ion-label {
         color: var(--ion-color-primary-shade);
       }
     }
@@ -49,11 +51,6 @@ ion-tabs {
     }
   }
 
-  &[slot="start"] {
-    border-radius: 0 12px 12px 0;
-    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.08), 4px 0 16px rgba(0, 0, 0, 0.04);
-  }
-
   &[slot="top"] {
     border-radius: 0 0 12px 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.04);
@@ -71,35 +68,32 @@ ion-tabs {
 
     &[slot="bottom"] {
       box-shadow: 0 -2px 8px rgba(44, 62, 80, 0.1),
-                  0 -4px 16px rgba(44, 62, 80, 0.06),
-                  0 -1px 4px rgba(var(--ion-color-primary-rgb), 0.08);
-    }
-
-    &[slot="start"] {
-      box-shadow: 2px 0 8px rgba(44, 62, 80, 0.1),
-                  4px 0 16px rgba(44, 62, 80, 0.06),
-                  1px 0 4px rgba(var(--ion-color-primary-rgb), 0.08);
+        0 -4px 16px rgba(44, 62, 80, 0.06),
+        0 -1px 4px rgba(var(--ion-color-primary-rgb), 0.08);
     }
 
     &[slot="top"] {
       box-shadow: 0 2px 8px rgba(44, 62, 80, 0.1),
-                  0 4px 16px rgba(44, 62, 80, 0.06),
-                  0 1px 4px rgba(var(--ion-color-primary-rgb), 0.08);
+        0 4px 16px rgba(44, 62, 80, 0.06),
+        0 1px 4px rgba(var(--ion-color-primary-rgb), 0.08);
     }
 
     ion-tab-button {
-      ion-icon, ion-label {
+      ion-icon,
+      ion-label {
         color: var(--ion-color-medium);
       }
 
       &[aria-selected="true"] {
-        ion-icon, ion-label {
+        ion-icon,
+        ion-label {
           color: var(--ion-color-primary);
         }
       }
 
       &:not([disabled]):hover {
-        ion-icon, ion-label {
+        ion-icon,
+        ion-label {
           color: var(--ion-color-primary-shade);
         }
       }
@@ -113,41 +107,33 @@ ion-tabs {
     --background: #273647;
 
     &[slot="bottom"] {
-      box-shadow: 0 -2px 8px rgba(23, 162, 184, 0.4),
-                  0 -4px 16px rgba(46, 178, 199, 0.3),
-                  0 -1px 4px rgba(23, 162, 184, 0.5);
-    }
-
-    &[slot="start"] {
-      box-shadow: 2px 0 8px rgba(23, 162, 184, 0.4),
-                  4px 0 16px rgba(46, 178, 199, 0.3),
-                  1px 0 4px rgba(23, 162, 184, 0.5);
+      box-shadow: 0 -2px 8px rgba($color: #17a2b8, $alpha: 0.5);
     }
 
     &[slot="top"] {
-      box-shadow: 0 2px 8px rgba(23, 162, 184, 0.4),
-                  0 4px 16px rgba(46, 178, 199, 0.3),
-                  0 1px 4px rgba(23, 162, 184, 0.5);
+      box-shadow: 0 2px 8px rgba($color: #17a2b8, $alpha: 0.5);
     }
 
     ion-tab-button {
-      ion-icon, ion-label {
+      ion-icon,
+      ion-label {
         color: #f8f9fa;
       }
 
       &[aria-selected="true"],
       &.tab-selected {
-        ion-icon, ion-label {
+        ion-icon,
+        ion-label {
           color: var(--ion-color-primary);
         }
       }
 
       &:not([disabled]):hover {
-        ion-icon, ion-label {
+        ion-icon,
+        ion-label {
           color: var(--ion-color-primary-tint);
         }
       }
     }
   }
 }
-
