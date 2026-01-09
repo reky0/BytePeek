@@ -1,7 +1,7 @@
 <bp-card [clickable]="clickable">
-  <ion-grid class="icon-card-grid">
+  <ion-grid class="icon-card-grid ion-align-items-center">
     <ion-row class="ion-align-items-center">
-      <ion-col size="2" class="icon-card__icon-col">
+      <ion-col class="icon-card__icon-col">
         @if (iconType === 'image') {
           <img [src]="iconValue" [alt]="title" class="icon-card__image" [class]="'icon-card__image--' + titleSize" />
         } @else if (iconType === 'ionic') {
@@ -10,7 +10,7 @@
           <span class="icon-card__text" [class]="'icon-card__text--' + titleSize">{{ iconValue }}</span>
         }
       </ion-col>
-      <ion-col size="10" class="icon-card__title-col">
+      <ion-col class="icon-card__title-col">
         <bp-title [size]="titleSize">{{ title }}</bp-title>
       </ion-col>
     </ion-row>

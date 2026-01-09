@@ -1,19 +1,40 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>Home</ion-title>
-  </ion-toolbar>
-</ion-header>
-
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Home</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <ion-grid class="home-container">
+    <ion-row>
+      <ion-col size="12" class="ion-text-center app-title">
+        <bp-title size="large">BytePeek</bp-title>
+      </ion-col>
+    </ion-row>
 
-  <div style="padding: 1rem;">
-    <ion-button expand="block" (click)="goToDemo()">
-      Go to Demo Page
-    </ion-button>
-  </div>
+    <ion-row class="search-container">
+      <ion-col size="12">
+        <ion-searchbar class="custom-searchbar" placeholder="Start exploring..." [animated]="true" [debounce]="300">
+        </ion-searchbar>
+      </ion-col>
+    </ion-row>
+
+    <ion-row>
+      <ion-col>
+        <ion-button expand="block" (click)="goToDemo()">
+          Go to Demo Page
+        </ion-button>
+      </ion-col>
+    </ion-row>
+
+  </ion-grid>
+
+  <ion-grid class="bp-m-lg">
+    <ion-row class="bp-mb-md">
+      <ion-col size="12">
+        <bp-title size="medium">Got anything in mind?</bp-title>
+      </ion-col>
+    </ion-row>
+    <ion-row>
+      @for (category of programmingLanguages; track $index) {
+        <ion-col size="12" sizeMd="6" sizeLg="4" class="bp-p-sm">
+          <bp-icon-card iconType="image" [iconValue]="getIconForCategory(category)" [title]="category.name" titleSize="medium" />
+        </ion-col>
+      }
+    </ion-row>
+  </ion-grid>
 </ion-content>
