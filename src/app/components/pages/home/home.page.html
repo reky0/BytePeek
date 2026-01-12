@@ -30,9 +30,14 @@
       </ion-col>
     </ion-row>
     <ion-row>
-      @for (category of programmingLanguages; track $index) {
+      @for (topicItem of allTopics; track topicItem.topic.topicId) {
         <ion-col size="12" sizeMd="6" sizeLg="4" class="bp-p-sm">
-          <bp-icon-card iconType="image" [iconValue]="getIconForCategory(category)" [title]="category.name" titleSize="medium" />
+          <bp-icon-card
+            iconType="image"
+            [iconValue]="getIconForTopic(topicItem)"
+            [title]="topicItem.topic.topicName"
+            titleSize="medium"
+            (click)="navigateToTopic(topicItem)" />
         </ion-col>
       }
     </ion-row>

@@ -2,6 +2,13 @@
   <div class="explanation-card">
     <bp-title [size]="'medium'" class="explanation-card__title">{{ title }}</bp-title>
     <bp-text [type]="'long'" class="explanation-card__text">{{ text }}</bp-text>
+    @if (tags && tags.length > 0) {
+      <div class="explanation-card__tags">
+        @for (tag of tags; track tag) {
+          <ion-chip (click)="onChipClick($event)">{{ tag }}</ion-chip>
+        }
+      </div>
+    }
     @if (code) {
       <div class="explanation-card__code">
         <bp-code-block [code]="code" [language]="language"></bp-code-block>

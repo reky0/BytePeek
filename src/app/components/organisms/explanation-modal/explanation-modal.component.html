@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>{{ explanation.title }}</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="dismiss()">
+        <ion-icon name="close"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="explanation-modal">
+    @if (isLoading) {
+      <div class="loading">
+        <p>Loading explanation...</p>
+      </div>
+    } @else {
+      <div class="explanation-header">
+        <bp-title size="large">{{ explanation.title }}</bp-title>
+
+        @if (explanation.tags && explanation.tags.length > 0) {
+          <div class="tags">
+            @for (tag of explanation.tags; track tag) {
+              <ion-chip>{{ tag }}</ion-chip>
+            }
+          </div>
+        }
+      </div>
+
+      <div class="markdown-content">
+        <markdown [data]="markdownContent"></markdown>
+      </div>
+    }
+  </div>
+</ion-content>

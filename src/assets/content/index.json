@@ -1,0 +1,90 @@
+{
+  "content": [
+    {
+      "categoryId": "programming",
+      "categoryName": "Programming",
+      "topics": [
+        {
+          "topicId": "python",
+          "topicName": "Python",
+          "explanations": [
+            {
+              "explanationId": "variables",
+              "title": "Variables",
+              "summary": "Variables store values. Example: `x = 5`",
+              "codeSnippet": "x = 5\ny = 'hello'\nz = 3.14",
+              "mdFile": "python/variables.md",
+              "tags": ["basic", "syntax"]
+            },
+            {
+              "explanationId": "loops",
+              "title": "Loops",
+              "summary": "Loops allow repeating code blocks. Example: `for i in range(5)`",
+              "codeSnippet": "for i in range(5):\n    print(i)\n\nwhile x < 10:\n    x += 1",
+              "mdFile": "python/loops.md",
+              "tags": ["control flow", "basic"]
+            },
+            {
+              "explanationId": "functions",
+              "title": "Functions",
+              "summary": "Functions are reusable blocks of code. Example: `def my_func():`",
+              "codeSnippet": "def greet(name):\n    return f'Hello, {name}!'\n\nresult = greet('World')",
+              "mdFile": "python/functions.md",
+              "tags": ["functions", "intermediate"]
+            }
+          ]
+        },
+        {
+          "topicId": "java",
+          "topicName": "Java",
+          "explanations": [
+            {
+              "explanationId": "variables",
+              "title": "Variables",
+              "summary": "Variables hold values. Example: `int x = 5;`",
+              "codeSnippet": "int x = 5;\nString name = \"John\";\ndouble pi = 3.14;",
+              "mdFile": "java/variables.md",
+              "tags": ["basic", "syntax"]
+            },
+            {
+              "explanationId": "classes",
+              "title": "Classes",
+              "summary": "Classes are blueprints for objects. Example: `public class MyClass {}`",
+              "codeSnippet": "public class Person {\n    private String name;\n    \n    public Person(String name) {\n        this.name = name;\n    }\n}",
+              "mdFile": "java/classes.md",
+              "tags": ["oop", "intermediate"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "categoryId": "shell",
+      "categoryName": "Shell & Command Line",
+      "topics": [
+        {
+          "topicId": "bash",
+          "topicName": "Bash",
+          "explanations": [
+            {
+              "explanationId": "loops",
+              "title": "Loops",
+              "summary": "Bash loops iterate over items. Example: `for i in {1..5}`",
+              "codeSnippet": "for i in {1..5}; do\n  echo $i\ndone\n\nwhile [ $count -lt 10 ]; do\n  count=$((count + 1))\ndone",
+              "mdFile": "bash/loops.md",
+              "tags": ["basic", "control flow"]
+            },
+            {
+              "explanationId": "variables",
+              "title": "Variables",
+              "summary": "Bash variables store data. Example: `name=\"John\"`",
+              "codeSnippet": "name=\"John\"\nage=25\necho \"$name is $age years old\"",
+              "mdFile": "bash/variables.md",
+              "tags": ["basic", "syntax"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

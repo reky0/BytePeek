@@ -28,6 +28,11 @@ export const routes: Routes = [
         title: 'BytePeek | Settings'
       },
       {
+        path: ':categoryId/:topicId',
+        loadComponent: () => import('../../pages/topic/topic.page').then(m => m.TopicPage),
+        title: 'BytePeek | Topic'
+      },
+      {
         path: '',
         redirectTo: 'home',
         pathMatch: 'full',
