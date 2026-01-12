@@ -53,6 +53,54 @@
               "codeSnippet": "public class Person {\n    private String name;\n    \n    public Person(String name) {\n        this.name = name;\n    }\n}",
               "mdFile": "java/classes.md",
               "tags": ["oop", "intermediate"]
+            },
+            {
+              "explanationId": "methods",
+              "title": "Methods",
+              "summary": "Methods define behavior. Example: `public void myMethod() {}`",
+              "codeSnippet": "public int add(int a, int b) {\n    return a + b;\n}\n\npublic static void main(String[] args) {\n    System.out.println(\"Hello World\");\n}",
+              "mdFile": "java/methods.md",
+              "tags": ["methods", "basic"]
+            },
+            {
+              "explanationId": "loops",
+              "title": "Loops",
+              "summary": "Loops repeat code. Example: `for(int i=0; i<5; i++)`",
+              "codeSnippet": "for(int i = 0; i < 5; i++) {\n    System.out.println(i);\n}\n\nwhile(count < 10) {\n    count++;\n}",
+              "mdFile": "java/loops.md",
+              "tags": ["control flow", "basic"]
+            },
+            {
+              "explanationId": "arrays",
+              "title": "Arrays",
+              "summary": "Arrays store multiple values. Example: `int[] numbers = new int[5];`",
+              "codeSnippet": "int[] numbers = {1, 2, 3, 4, 5};\nString[] names = new String[3];\n\nfor(int num : numbers) {\n    System.out.println(num);\n}",
+              "mdFile": "java/arrays.md",
+              "tags": ["data structures", "basic"]
+            },
+            {
+              "explanationId": "inheritance",
+              "title": "Inheritance",
+              "summary": "Inheritance enables code reuse. Example: `class Dog extends Animal`",
+              "codeSnippet": "public class Animal {\n    protected String name;\n    public void eat() { }\n}\n\npublic class Dog extends Animal {\n    public void bark() {\n        System.out.println(\"Woof!\");\n    }\n}",
+              "mdFile": "java/inheritance.md",
+              "tags": ["oop", "intermediate"]
+            },
+            {
+              "explanationId": "interfaces",
+              "title": "Interfaces",
+              "summary": "Interfaces define contracts. Example: `interface Drawable`",
+              "codeSnippet": "public interface Drawable {\n    void draw();\n}\n\npublic class Circle implements Drawable {\n    public void draw() {\n        System.out.println(\"Drawing circle\");\n    }\n}",
+              "mdFile": "java/interfaces.md",
+              "tags": ["oop", "intermediate"]
+            },
+            {
+              "explanationId": "exceptions",
+              "title": "Exception Handling",
+              "summary": "Handle errors gracefully. Example: `try { } catch(Exception e) { }`",
+              "codeSnippet": "try {\n    int result = 10 / 0;\n} catch(ArithmeticException e) {\n    System.out.println(\"Error: \" + e.getMessage());\n} finally {\n    System.out.println(\"Cleanup\");\n}",
+              "mdFile": "java/exceptions.md",
+              "tags": ["error handling", "intermediate"]
             }
           ]
         }

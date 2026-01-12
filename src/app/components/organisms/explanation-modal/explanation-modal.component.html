@@ -13,7 +13,10 @@
   <div class="explanation-modal">
     @if (isLoading) {
       <div class="loading">
-        <p>Loading explanation...</p>
+        <ion-spinner name="crescent"></ion-spinner>
+        <ion-text>
+          <p>Loading explanation...</p>
+        </ion-text>
       </div>
     } @else {
       <div class="explanation-header">
@@ -29,7 +32,17 @@
       </div>
 
       <div class="markdown-content">
-        <markdown [data]="markdownContent"></markdown>
+        @for (section of contentSections; track $index) {
+          @if (section.type === 'markdown') {
+            <div class="markdown-section">
+              <markdown [data]="section.content!"></markdown>
+            </div>
+          } @else if (section.type === 'code') {
+            <div class="code-section">
+              <bp-code-block [code]="section.code!" [language]="section.language!"></bp-code-block>
+            </div>
+          }
+        }
       </div>
     }
   </div>

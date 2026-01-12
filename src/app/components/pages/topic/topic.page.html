@@ -1,0 +1,40 @@
+<ion-fab class="scrollToTop-fab" [class.visible]="showStickyToolbar" vertical="bottom" horizontal="end" slot="fixed">
+  <ion-fab-button type="button" size="small" (click)="scrollToTop()">
+    <ion-icon name="arrow-up"></ion-icon>
+  </ion-fab-button>
+</ion-fab>
+
+<ion-content [fullscreen]="true" (ionScroll)="onScroll($event)" [scrollEvents]="true">
+  <div class="topic-container ion-justify-content-center">
+    @if (topic) {
+      <div class="topic-header">
+        <ion-buttons class="back-button">
+          <ion-back-button defaultHref="/home"></ion-back-button>
+        </ion-buttons>
+        <bp-title size="large">{{ topic.topicName }}</bp-title>
+      </div>
+
+      <div class="explanations-list">
+        @for (explanation of topic.explanations; track explanation.explanationId) {
+          <div (click)="openExplanation(explanation)">
+            <bp-explanation-card
+              [title]="explanation.title"
+              [text]="explanation.summary"
+              [code]="explanation.codeSnippet"
+              [language]="getLanguageFromTopic()"
+              [tags]="explanation.tags"
+              [clickable]="true">
+            </bp-explanation-card>
+          </div>
+        }
+      </div>
+    } @else {
+      <div class="loading-container">
+        <ion-spinner name="crescent"></ion-spinner>
+        <ion-text>
+          <p>Loading topic...</p>
+        </ion-text>
+      </div>
+    }
+  </div>
+</ion-content>

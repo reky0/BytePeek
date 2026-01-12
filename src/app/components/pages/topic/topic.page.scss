@@ -1,0 +1,79 @@
+.scrollToTop-fab {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.3s ease-in-out;
+  pointer-events: none;
+
+  &.visible {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+  }
+
+  ion-fab-button {
+    --background: var(--ion-color-primary);
+    --background-hover: var(--ion-color-primary-shade);
+    --background-activated: var(--ion-color-primary-tint);
+    --color: white;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    overflow: hidden;
+
+    ion-back-button {
+      --color: white;
+      --icon-font-size: 24px;
+    }
+  }
+}
+
+// Dark theme
+@media (prefers-color-scheme: dark) {
+  .bac--k-fab {
+    ion-fab-button {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+  }
+}
+
+.topic-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.topic-header {
+  margin-bottom: 24px;
+  position: relative;
+
+  .back-button {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+  }
+
+  bp-title {
+    display: block;
+    text-align: center;
+    padding: 0 48px; // Space for back button
+  }
+}
+
+.explanations-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+
+  // Mobile: single column
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.loading {
+  font-size: 1.1rem;
+}
