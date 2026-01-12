@@ -3,7 +3,7 @@
     <ion-row class="ion-align-items-center">
       <ion-col class="icon-card__icon-col">
         @if (iconType === 'image') {
-          <img [src]="iconValue" [alt]="title" class="icon-card__image" [class]="'icon-card__image--' + titleSize" />
+          <ion-img [src]="iconValue" [alt]="title" class="icon-card__image" [class]="'icon-card__image--' + titleSize"></ion-img>
         } @else if (iconType === 'ionic') {
           <ion-icon [name]="iconValue" class="icon-card__ionic-icon" [class]="'icon-card__ionic-icon--' + titleSize"></ion-icon>
         } @else if (iconType === 'text') {

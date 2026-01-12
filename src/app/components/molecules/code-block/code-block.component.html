@@ -1,6 +1,6 @@
-<div class="code-block">
-  <div class="code-block__header">
-    <span class="code-block__language">{{ language }}</span>
+<ion-card class="code-block">
+  <ion-card-header class="code-block__header">
+    <ion-label class="code-block__language">{{ language }}</ion-label>
     <ion-button
       fill="clear"
       size="small"
@@ -13,6 +13,8 @@
       ></ion-icon>
       {{ isCopied() ? 'Copied!' : 'Copy' }}
     </ion-button>
-  </div>
-  <pre class="code-block__code"><code [innerHTML]="highlightedCode()" class="hljs"></code></pre>
-</div>
+  </ion-card-header>
+  <ion-card-content>
+    <pre class="code-block__code"><code [innerHTML]="highlightedCode()" class="hljs"></code></pre>
+  </ion-card-content>
+</ion-card>

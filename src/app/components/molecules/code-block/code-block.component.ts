@@ -1,7 +1,7 @@
 import { Component, Input, signal, OnChanges, SimpleChanges, SecurityContext } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { DomSanitizer } from '@angular/platform-browser';
-import { IonButton, IonIcon } from '@ionic/angular/standalone';
+import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { IonButton, IonIcon, IonCard, IonCardHeader, IonCardContent, IonLabel } from '@ionic/angular/standalone';
 import { copyOutline, checkmarkOutline } from 'ionicons/icons';
 import { Clipboard } from '@capacitor/clipboard';
 import hljs from 'highlight.js';
@@ -11,13 +11,13 @@ import hljs from 'highlight.js';
   templateUrl: './code-block.component.html',
   styleUrls: ['./code-block.component.scss'],
   standalone: true,
-  imports: [CommonModule, IonButton, IonIcon]
+  imports: [CommonModule, IonButton, IonIcon, IonCard, IonCardHeader, IonCardContent, IonLabel]
 })
 export class CodeBlockComponent implements OnChanges {
   @Input() language: string = 'plaintext';
   @Input() code: string = '';
 
-  highlightedCode = signal('');
+  highlightedCode = signal<SafeHtml>('');
   isCopied = signal(false);
   copyIcon = copyOutline;
   checkIcon = checkmarkOutline;
@@ -45,11 +45,12 @@ export class CodeBlockComponent implements OnChanges {
         highlighted = hljs.highlightAuto(this.code).value;
       }
 
-      const sanitized = this.sanitizer.sanitize(SecurityContext.HTML, highlighted) || '';
-      this.highlightedCode.set(sanitized);
+      // Use bypassSecurityTrustHtml instead of sanitize to preserve HTML formatting
+      const trustedHtml = this.sanitizer.bypassSecurityTrustHtml(highlighted);
+      this.highlightedCode.set(trustedHtml);
     } catch (error) {
       console.error('Syntax highlighting error:', error);
-      this.highlightedCode.set(this.code);
+      this.highlightedCode.set(this.sanitizer.bypassSecurityTrustHtml(this.code));
     }
   }
 

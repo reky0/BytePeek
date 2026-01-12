@@ -1,6 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { IonIcon, IonGrid, IonRow, IonCol } from '@ionic/angular/standalone';
+import { IonIcon, IonGrid, IonRow, IonCol, IonImg } from '@ionic/angular/standalone';
 import { CardComponent } from '../../atoms/card/card.component';
 import { TitleComponent } from '../../atoms/title/title.component';
 
@@ -11,7 +11,7 @@ export type IconType = 'image' | 'ionic' | 'text';
   templateUrl: './icon-card.component.html',
   styleUrls: ['./icon-card.component.scss'],
   standalone: true,
-  imports: [CommonModule, IonIcon, IonGrid, IonRow, IonCol, CardComponent, TitleComponent]
+  imports: [CommonModule, IonIcon, IonGrid, IonRow, IonCol, IonImg, CardComponent, TitleComponent]
 })
 export class IconCardComponent {
   @Input() iconType: IconType = 'ionic';

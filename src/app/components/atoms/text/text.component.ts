@@ -1,5 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { IonText } from '@ionic/angular/standalone';
 
 export type TextType = 'short' | 'long';
 
@@ -8,7 +9,7 @@ export type TextType = 'short' | 'long';
   templateUrl: './text.component.html',
   styleUrls: ['./text.component.scss'],
   standalone: true,
-  imports: [CommonModule]
+  imports: [CommonModule, IonText]
 })
 export class TextComponent {
   @Input() type: TextType = 'short';

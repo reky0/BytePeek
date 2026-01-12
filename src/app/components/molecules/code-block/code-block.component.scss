@@ -4,13 +4,23 @@
   overflow: hidden;
   border: 1px solid #d9d9d9;
 
+  ion-card-header {
+    padding: 0;
+  }
+
+  ion-card-content {
+    padding: 0;
+  }
+
   &__header {
-    display: flex;
+    display: flex !important;
+    flex-direction: row !important;
     justify-content: space-between;
     align-items: center;
-    padding: 0.75rem 1rem;
+    padding: 0.75rem 1rem !important;
     background-color: #e9ecef;
     border-bottom: 1px solid #d9d9d9;
+    gap: 1rem;
   }
 
   &__language {
@@ -19,10 +29,16 @@
     color: #6c757d;
     text-transform: uppercase;
     letter-spacing: 0.05em;
+    flex: 0 0 auto;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: inline-block;
   }
 
   &__copy-btn {
     --color: #6c757d;
+    flex: 0 0 auto;
+    margin-left: auto;
 
     &:hover {
       --color: #495057;
@@ -36,8 +52,6 @@
   &__code {
     margin: 0;
     padding: 0;
-
-
     font-family: var(--font-ubuntu-mono);
     font-size: 0.875rem;
     line-height: 1.6;
